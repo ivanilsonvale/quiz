@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="css.css">
+ <script>
+    function Quiz(num){
+        switch(num){
+            case"b":
+                  alert("Resposta certa")
+                       break
+                  default:
+                    alert("Resposta Errada")     
+        }
+        window.location.href="q1.html"
+    }
+ </script>
+
+
+</head>
+<body>
+
+    <div class="container">
+        <h1>PERGUNTA 1</h1>
+    </div>
+
+    <div class="negao-container">
+        <h1>Qual é o planeta em que vivemos?</h1>
+    </div>
+
+        <div  onclick="Quiz('a')" class="negao">
+            <h2>(A) Marte</h2>
+        </div>
+
+        <div onclick="Quiz('b')" class="negao">
+            <h2>(B) Terra</h2>
+        </div>
+
+        <div onclick="Quiz('c')" class="negao">
+            <h2>(C) Júpiter</h2>
+        </div>
+
+        <div onclick="Quiz('d')" class="negao">
+            <h2>(D) Saturno</h2>
+        </div>
+
+    </div>
+
+</body>
+</html>

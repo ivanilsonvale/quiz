@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css.css">
+    <title>Document</title>
+</head>
+<body>
+ 
+
+
+
+        <h1>Parabéns! Você acabou o quiz com sucesso!!!</h1>
+
+
+<button onclick="relniciar()">Reiniciar Quiz</button>
+
+
+
+
+
+<script>
+
+
+      localStorage.getItem("pontos") || 0;
+
+
+
+
+      document.getElementById("pontuacao").innerText = "Sua pontuação total: " + pontos +" pontos";
+
+      function reiniciar(){
+    
+        localStorage.setItem("pontos", 0);
+
+        window.location.href = "index1.html";
+    }
+
+
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="css.css">
+ <script>
+    function Quiz(num){
+        switch(num){
+            case"c":
+                  alert("Resposta certa")
+                       break
+                  default:
+                    alert("Resposta Errada")     
+        }
+        window.location.href="q3.html"
+    }
+ </script>
+
+
+</head>
+<body>
+
+    <div class="container">
+        <h1>PERGUNTA 3</h1>
+    </div>
+
+    <div class="negao-container">
+        <h1>Qual é o maior animal terrestre?</h1>
+    </div>
+
+        <div  onclick="Quiz('a')" class="negao">
+            <h2>(A) Leão</h2>
+        </div>
+
+        <div onclick="Quiz('b')" class="negao">
+            <h2>(B) cavalo</h2>
+        </div>
+
+        <div onclick="Quiz('c')" class="negao">
+            <h2>(C) Elefante</h2>
+        </div>
+
+        <div onclick="Quiz('d')" class="negao">
+            <h2>(D) girafa</h2>
+        </div>
+
+    </div>
+
+</body>
+</html>
